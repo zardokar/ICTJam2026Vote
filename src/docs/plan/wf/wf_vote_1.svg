@@ -1,0 +1,354 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1990" viewBox="0 0 1000 1990" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8fb3e8"/></marker></defs>
+<rect width="1000" height="1990" fill="#16181c"/>
+<rect x="0" y="0" width="1000" height="32" fill="#c0392b"/>
+<text x="16" y="21" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:13px;font-weight:bold" fill="#fff" text-anchor="start">ตัวอย่างแต่งขึ้น · wireframe wf_vote_1 · ข้อมูลทั้งหมดเป็น [DEMO]</text>
+<text x="984" y="21" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:11px;font-weight:normal" fill="#fff" text-anchor="end">1000 px desktop</text>
+<rect x="24" y="56" width="952" height="700" rx="12" fill="#121418" stroke="#3a3f48" stroke-width="1.5" />
+<line x1="48" y1="56" x2="48" y2="756" stroke="#2a2e36" stroke-width=".5"/>
+<line x1="72" y1="56" x2="72" y2="756" stroke="#2a2e36" stroke-width=".5"/>
+<line x1="96" y1="56" x2="96" y2="756" stroke="#2a2e36" stroke-width=".5"/>
+<line x1="120" y1="56" x2="120" y2="756" stroke="#2a2e36" stroke-width=".5"/>
+<line x1="144" y1="56" x2="144" y2="756" stroke="#2a2e36" stroke-width=".5"/>
+<line x1="168" y1="56" x2="168" y2="756" stroke="#2a2e36" stroke-width=".5"/>
+<line x1="192" y1="56" x2="192" y2="756" stroke="#2a2e36" stroke-width=".5"/>
+<line x1="216" y1="56" x2="216" y2="756" stroke="#2a2e36" stroke-width=".5"/>
+<line x1="240" y1="56" x2="240" y2="756" stroke="#2a2e36" stroke-width=".5"/>
+<line x1="264" y1="56" x2="264" y2="756" stroke="#2a2e36" stroke-width=".5"/>
+<line x1="288" y1="56" x2="288" y2="756" stroke="#2a2e36" stroke-width=".5"/>
+<line x1="312" y1="56" x2="312" y2="756" stroke="#2a2e36" stroke-width=".5"/>
+<line x1="336" y1="56" x2="336" y2="756" stroke="#2a2e36" stroke-width=".5"/>
+<line x1="360" y1="56" x2="360" y2="756" stroke="#2a2e36" stroke-width=".5"/>
+<line x1="384" y1="56" x2="384" y2="756" stroke="#2a2e36" stroke-width=".5"/>
+<line x1="408" y1="56" x2="408" y2="756" stroke="#2a2e36" stroke-width=".5"/>
+<line x1="432" y1="56" x2="432" y2="756" stroke="#2a2e36" stroke-width=".5"/>
+<line x1="456" y1="56" x2="456" y2="756" stroke="#2a2e36" stroke-width=".5"/>
+<line x1="480" y1="56" x2="480" y2="756" stroke="#2a2e36" stroke-width=".5"/>
+<line x1="504" y1="56" x2="504" y2="756" stroke="#2a2e36" stroke-width=".5"/>
+<line x1="528" y1="56" x2="528" y2="756" stroke="#2a2e36" stroke-width=".5"/>
+<line x1="552" y1="56" x2="552" y2="756" stroke="#2a2e36" stroke-width=".5"/>
+<line x1="576" y1="56" x2="576" y2="756" stroke="#2a2e36" stroke-width=".5"/>
+<line x1="600" y1="56" x2="600" y2="756" stroke="#2a2e36" stroke-width=".5"/>
+<line x1="624" y1="56" x2="624" y2="756" stroke="#2a2e36" stroke-width=".5"/>
+<line x1="648" y1="56" x2="648" y2="756" stroke="#2a2e36" stroke-width=".5"/>
+<line x1="672" y1="56" x2="672" y2="756" stroke="#2a2e36" stroke-width=".5"/>
+<line x1="696" y1="56" x2="696" y2="756" stroke="#2a2e36" stroke-width=".5"/>
+<line x1="720" y1="56" x2="720" y2="756" stroke="#2a2e36" stroke-width=".5"/>
+<line x1="744" y1="56" x2="744" y2="756" stroke="#2a2e36" stroke-width=".5"/>
+<line x1="768" y1="56" x2="768" y2="756" stroke="#2a2e36" stroke-width=".5"/>
+<line x1="792" y1="56" x2="792" y2="756" stroke="#2a2e36" stroke-width=".5"/>
+<line x1="816" y1="56" x2="816" y2="756" stroke="#2a2e36" stroke-width=".5"/>
+<line x1="840" y1="56" x2="840" y2="756" stroke="#2a2e36" stroke-width=".5"/>
+<line x1="864" y1="56" x2="864" y2="756" stroke="#2a2e36" stroke-width=".5"/>
+<line x1="888" y1="56" x2="888" y2="756" stroke="#2a2e36" stroke-width=".5"/>
+<line x1="912" y1="56" x2="912" y2="756" stroke="#2a2e36" stroke-width=".5"/>
+<line x1="936" y1="56" x2="936" y2="756" stroke="#2a2e36" stroke-width=".5"/>
+<line x1="960" y1="56" x2="960" y2="756" stroke="#2a2e36" stroke-width=".5"/>
+<rect x="32" y="64" width="936" height="72" rx="6" fill="none" stroke="#6b7a99" stroke-width="1" stroke-dasharray="6 4" />
+<text x="40" y="78" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:11px;font-weight:bold" fill="#6b7a99" text-anchor="start">STATUS</text>
+<text x="48" y="112" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:17px;font-weight:bold" fill="#c9ced6" text-anchor="start">[DEMO JAM TITLE]</text>
+<circle cx="366" cy="106" r="14" fill="#e8b64a" stroke="#5a606b" stroke-width="1.5"/>
+<g transform="translate(354,94) scale(1)" fill="none" stroke="#16181c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M5 12l5 5 9-10"/></g>
+<line x1="382" y1="106" x2="410" y2="106" stroke="#5a606b" stroke-width="1.5"/>
+<circle cx="438" cy="106" r="14" fill="#2b2f37" stroke="#e8b64a" stroke-width="2"/>
+<text x="438" y="111" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:13px;font-weight:bold" fill="#c9ced6" text-anchor="middle">2</text>
+<line x1="454" y1="106" x2="482" y2="106" stroke="#5a606b" stroke-width="1.5"/>
+<circle cx="510" cy="106" r="14" fill="#1e2127" stroke="#5a606b" stroke-width="1.5"/>
+<text x="510" y="111" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:13px;font-weight:bold" fill="#c9ced6" text-anchor="middle">3</text>
+<line x1="526" y1="106" x2="554" y2="106" stroke="#5a606b" stroke-width="1.5"/>
+<circle cx="582" cy="106" r="14" fill="#1e2127" stroke="#5a606b" stroke-width="1.5"/>
+<text x="582" y="111" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:13px;font-weight:bold" fill="#c9ced6" text-anchor="middle">4</text>
+<text x="366" y="132" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:11px;font-weight:normal" fill="#7d8590" text-anchor="start">award 1-4 (3 เกม + 1 แอนิเมชัน)</text>
+<rect x="744" y="90" width="160" height="32" rx="16" fill="#1e2127" stroke="#5a606b" stroke-width="1.2" />
+<text x="760" y="111" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:13px;font-weight:normal" fill="#7d8590" text-anchor="start">[DEMO 68131xxxx]</text>
+<g transform="translate(920,94) scale(1)" fill="none" stroke="#7d8590" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="12" cy="12" r="9"/>
+<path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5V14 M12 17h.01"/></g>
+<rect x="32" y="144" width="936" height="520" rx="6" fill="none" stroke="#6b7a99" stroke-width="1" stroke-dasharray="6 4" />
+<text x="40" y="158" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:11px;font-weight:bold" fill="#6b7a99" text-anchor="start">CONTENT</text>
+<text x="48" y="190" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:20px;font-weight:bold" fill="#c9ced6" text-anchor="start">[DEMO award name]</text>
+<text x="48" y="212" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:13px;font-weight:normal" fill="#7d8590" text-anchor="start">[DEMO award english]</text>
+<rect x="50" y="236" width="168" height="165" rx="8" fill="#0b0c0e"/>
+<rect x="48" y="232" width="168" height="165" rx="8" fill="#1e2127" stroke="#5a606b" stroke-width="1.5" />
+<rect x="56" y="240" width="152" height="125" rx="4" fill="#2b2f37" stroke="#5a606b" stroke-width="1" />
+<path d="M56 365 L115.2 291.85 L148.8 325.1 L174.0 298.5 L208 365" fill="none" stroke="#5a606b"/>
+<text x="132.0" y="252" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:11px;font-weight:normal" fill="#7d8590" text-anchor="middle">[DEMO cover]</text>
+<text x="56" y="385" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:13px;font-weight:normal" fill="#c9ced6" text-anchor="start">[DEMO title]</text>
+<g transform="translate(190,371) scale(0.75)" fill="none" stroke="#7d8590" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M14 4h6v6 M20 4l-9 9 M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></g>
+<rect x="234" y="236" width="168" height="165" rx="8" fill="#0b0c0e"/>
+<rect x="232" y="232" width="168" height="165" rx="8" fill="#1e2127" stroke="#e8b64a" stroke-width="3" />
+<rect x="240" y="240" width="152" height="125" rx="4" fill="#2b2f37" stroke="#5a606b" stroke-width="1" />
+<path d="M240 365 L299.2 291.85 L332.8 325.1 L358.0 298.5 L392 365" fill="none" stroke="#5a606b"/>
+<text x="316.0" y="252" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:11px;font-weight:normal" fill="#7d8590" text-anchor="middle">[DEMO cover]</text>
+<text x="240" y="385" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:13px;font-weight:normal" fill="#c9ced6" text-anchor="start">[DEMO title]</text>
+<g transform="translate(374,371) scale(0.75)" fill="none" stroke="#7d8590" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M14 4h6v6 M20 4l-9 9 M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></g>
+<circle cx="386" cy="246" r="13" fill="#e8b64a"/>
+<g transform="translate(375,235) scale(0.9)" fill="none" stroke="#16181c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M5 12l5 5 9-10"/></g>
+<rect x="228" y="228" width="176" height="173" rx="11" fill="none" stroke="#e8b64a" stroke-opacity=".25" stroke-width="6"/>
+<rect x="418" y="236" width="168" height="165" rx="8" fill="#0b0c0e"/>
+<rect x="416" y="232" width="168" height="165" rx="8" fill="#1e2127" stroke="#5a606b" stroke-width="1.5" />
+<rect x="424" y="240" width="152" height="125" rx="4" fill="#2b2f37" stroke="#5a606b" stroke-width="1" />
+<path d="M424 365 L483.2 291.85 L516.8 325.1 L542.0 298.5 L576 365" fill="none" stroke="#5a606b"/>
+<text x="500.0" y="252" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:11px;font-weight:normal" fill="#7d8590" text-anchor="middle">[DEMO cover]</text>
+<text x="424" y="385" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:13px;font-weight:normal" fill="#c9ced6" text-anchor="start">[DEMO title]</text>
+<g transform="translate(558,371) scale(0.75)" fill="none" stroke="#7d8590" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M14 4h6v6 M20 4l-9 9 M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></g>
+<rect x="602" y="236" width="168" height="165" rx="8" fill="#0b0c0e"/>
+<rect x="600" y="232" width="168" height="165" rx="8" fill="#1e2127" stroke="#5a606b" stroke-width="1.5" />
+<rect x="608" y="240" width="152" height="125" rx="4" fill="#2b2f37" stroke="#5a606b" stroke-width="1" />
+<path d="M608 365 L667.2 291.85 L700.8 325.1 L726.0 298.5 L760 365" fill="none" stroke="#5a606b"/>
+<text x="684.0" y="252" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:11px;font-weight:normal" fill="#7d8590" text-anchor="middle">[DEMO cover]</text>
+<text x="608" y="385" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:13px;font-weight:normal" fill="#7d8590" text-anchor="start">[DEMO title]</text>
+<g transform="translate(742,371) scale(0.75)" fill="none" stroke="#7d8590" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M14 4h6v6 M20 4l-9 9 M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></g>
+<rect x="600" y="232" width="168" height="165" rx="8" fill="#16181c" fill-opacity=".62"/>
+<g transform="translate(668.0,278.5) scale(1.35)" fill="none" stroke="#c9ced6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M7 11V8a5 5 0 0 1 10 0v3 M5 11h14v9H5z"/></g>
+<rect x="786" y="236" width="168" height="165" rx="8" fill="#0b0c0e"/>
+<rect x="784" y="232" width="168" height="165" rx="8" fill="#1e2127" stroke="#5a606b" stroke-width="1.5" />
+<rect x="792" y="240" width="152" height="125" rx="4" fill="#2b2f37" stroke="#5a606b" stroke-width="1" />
+<path d="M792 365 L851.2 291.85 L884.8 325.1 L910.0 298.5 L944 365" fill="none" stroke="#5a606b"/>
+<text x="868.0" y="252" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:11px;font-weight:normal" fill="#7d8590" text-anchor="middle">[DEMO cover]</text>
+<text x="792" y="385" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:13px;font-weight:normal" fill="#c9ced6" text-anchor="start">[DEMO title]</text>
+<g transform="translate(926,371) scale(0.75)" fill="none" stroke="#7d8590" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M14 4h6v6 M20 4l-9 9 M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></g>
+<rect x="50" y="416" width="168" height="165" rx="8" fill="#0b0c0e"/>
+<rect x="48" y="412" width="168" height="165" rx="8" fill="#1e2127" stroke="#5a606b" stroke-width="1.5" />
+<rect x="56" y="420" width="152" height="125" rx="4" fill="#2b2f37" stroke="#5a606b" stroke-width="1" />
+<path d="M56 545 L115.2 471.85 L148.8 505.1 L174.0 478.5 L208 545" fill="none" stroke="#5a606b"/>
+<text x="132.0" y="432" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:11px;font-weight:normal" fill="#7d8590" text-anchor="middle">[DEMO cover]</text>
+<text x="56" y="565" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:13px;font-weight:normal" fill="#c9ced6" text-anchor="start">[DEMO title]</text>
+<g transform="translate(190,551) scale(0.75)" fill="none" stroke="#7d8590" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M14 4h6v6 M20 4l-9 9 M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></g>
+<rect x="234" y="416" width="168" height="165" rx="8" fill="#0b0c0e"/>
+<rect x="232" y="412" width="168" height="165" rx="8" fill="#1e2127" stroke="#5a606b" stroke-width="1.5" />
+<rect x="240" y="420" width="152" height="125" rx="4" fill="#2b2f37" stroke="#5a606b" stroke-width="1" />
+<path d="M240 545 L299.2 471.85 L332.8 505.1 L358.0 478.5 L392 545" fill="none" stroke="#5a606b"/>
+<text x="316.0" y="432" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:11px;font-weight:normal" fill="#7d8590" text-anchor="middle">[DEMO cover]</text>
+<text x="240" y="565" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:13px;font-weight:normal" fill="#c9ced6" text-anchor="start">[DEMO title]</text>
+<g transform="translate(374,551) scale(0.75)" fill="none" stroke="#7d8590" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M14 4h6v6 M20 4l-9 9 M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></g>
+<rect x="418" y="416" width="168" height="165" rx="8" fill="#0b0c0e"/>
+<rect x="416" y="412" width="168" height="165" rx="8" fill="#1e2127" stroke="#5a606b" stroke-width="1.5" />
+<rect x="424" y="420" width="152" height="125" rx="4" fill="#23262d" stroke="#5a606b" stroke-width="1" stroke-dasharray="4 4" />
+<text x="500.0" y="486.5" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:20px;font-weight:bold" fill="#7d8590" text-anchor="middle">[DEMO #]</text>
+<text x="424" y="565" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:13px;font-weight:normal" fill="#c9ced6" text-anchor="start">[DEMO title]</text>
+<g transform="translate(558,551) scale(0.75)" fill="none" stroke="#7d8590" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M14 4h6v6 M20 4l-9 9 M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></g>
+<rect x="602" y="416" width="168" height="165" rx="8" fill="#0b0c0e"/>
+<rect x="600" y="412" width="168" height="165" rx="8" fill="#1e2127" stroke="#5a606b" stroke-width="1.5" />
+<rect x="608" y="420" width="152" height="125" rx="4" fill="#2b2f37" stroke="#5a606b" stroke-width="1" />
+<path d="M608 545 L667.2 471.85 L700.8 505.1 L726.0 478.5 L760 545" fill="none" stroke="#5a606b"/>
+<text x="684.0" y="432" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:11px;font-weight:normal" fill="#7d8590" text-anchor="middle">[DEMO cover]</text>
+<text x="608" y="565" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:13px;font-weight:normal" fill="#c9ced6" text-anchor="start">[DEMO title]</text>
+<g transform="translate(742,551) scale(0.75)" fill="none" stroke="#7d8590" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M14 4h6v6 M20 4l-9 9 M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></g>
+<rect x="786" y="416" width="168" height="165" rx="8" fill="#0b0c0e"/>
+<rect x="784" y="412" width="168" height="165" rx="8" fill="#1e2127" stroke="#5a606b" stroke-width="1.5" />
+<rect x="792" y="420" width="152" height="125" rx="4" fill="#2b2f37" stroke="#5a606b" stroke-width="1" />
+<path d="M792 545 L851.2 471.85 L884.8 505.1 L910.0 478.5 L944 545" fill="none" stroke="#5a606b"/>
+<text x="868.0" y="432" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:11px;font-weight:normal" fill="#7d8590" text-anchor="middle">[DEMO cover]</text>
+<text x="792" y="565" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:13px;font-weight:normal" fill="#c9ced6" text-anchor="start">[DEMO title]</text>
+<g transform="translate(926,551) scale(0.75)" fill="none" stroke="#7d8590" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M14 4h6v6 M20 4l-9 9 M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></g>
+<defs><linearGradient id="fd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121418" stop-opacity="0"/><stop offset="1" stop-color="#121418"/></linearGradient></defs>
+<rect x="48" y="592" width="168" height="48" rx="8" fill="#1e2127" stroke="#5a606b" stroke-width="1.5" />
+<rect x="232" y="592" width="168" height="48" rx="8" fill="#1e2127" stroke="#5a606b" stroke-width="1.5" />
+<rect x="416" y="592" width="168" height="48" rx="8" fill="#1e2127" stroke="#5a606b" stroke-width="1.5" />
+<rect x="600" y="592" width="168" height="48" rx="8" fill="#1e2127" stroke="#5a606b" stroke-width="1.5" />
+<rect x="784" y="592" width="168" height="48" rx="8" fill="#1e2127" stroke="#5a606b" stroke-width="1.5" />
+<rect x="34" y="582" width="932" height="70" fill="url(#fd)"/>
+<rect x="956" y="232" width="4" height="400" rx="2" fill="#2a2e36"/><rect x="956" y="232" width="4" height="150" rx="2" fill="#5a606b"/>
+<rect x="32" y="672" width="936" height="76" rx="6" fill="none" stroke="#6b7a99" stroke-width="1" stroke-dasharray="6 4" />
+<text x="40" y="686" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:11px;font-weight:bold" fill="#6b7a99" text-anchor="start">COMMANDS</text>
+<rect x="50" y="694" width="56" height="44" rx="10" fill="#0b0c0e"/>
+<rect x="48" y="690" width="56" height="44" rx="10" fill="#2b2f37" stroke="#5a606b" stroke-width="1.5" />
+<g transform="translate(64,700) scale(1)" fill="none" stroke="#c9ced6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M15 6l-6 6 6 6"/></g>
+<rect x="898" y="694" width="56" height="44" rx="10" fill="#0b0c0e"/>
+<rect x="896" y="690" width="56" height="44" rx="10" fill="#2b2f37" stroke="#5a606b" stroke-width="1.5" />
+<g transform="translate(912,700) scale(1)" fill="none" stroke="#c9ced6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M9 6l6 6-6 6"/></g>
+<rect x="370.0" y="694" width="260" height="36" rx="18" fill="#1e2127" stroke="#5a606b" stroke-width="1.2" />
+<rect x="378.0" y="700" width="40" height="24" rx="4" fill="#2b2f37" stroke="#e8b64a" stroke-width="1.5" />
+<text x="428.0" y="717" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:13px;font-weight:normal" fill="#c9ced6" text-anchor="start">[DEMO picked title]</text>
+<line x1="544" y1="194" x2="370" y2="230" stroke="#8fb3e8" stroke-width="1" marker-end="url(#ar)"/>
+<text x="548" y="190" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:11px;font-weight:normal" fill="#8fb3e8" text-anchor="start">MAIN INPUT: cover card · กดเลือก 1 ใบต่อรางวัล</text>
+<text x="24" y="820" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:15px;font-weight:bold" fill="#c9ced6" text-anchor="start">STATE STRIP · cover card</text>
+<rect x="26" y="840" width="140" height="143" rx="8" fill="#0b0c0e"/>
+<rect x="24" y="836" width="140" height="143" rx="8" fill="#1e2127" stroke="#5a606b" stroke-width="1.5" />
+<rect x="32" y="844" width="124" height="103" rx="4" fill="#2b2f37" stroke="#5a606b" stroke-width="1" />
+<path d="M32 947 L80.0 885.95 L108.0 913.7 L129.0 891.5 L156 947" fill="none" stroke="#5a606b"/>
+<text x="94.0" y="856" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:11px;font-weight:normal" fill="#7d8590" text-anchor="middle">[DEMO cover]</text>
+<text x="32" y="967" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:13px;font-weight:normal" fill="#c9ced6" text-anchor="start">[DEMO title]</text>
+<g transform="translate(138,953) scale(0.75)" fill="none" stroke="#7d8590" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M14 4h6v6 M20 4l-9 9 M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></g>
+<text x="24" y="1000" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:11px;font-weight:normal" fill="#7d8590" text-anchor="start">พัก</text>
+<rect x="186" y="839" width="140" height="143" rx="8" fill="#0b0c0e"/>
+<rect x="184" y="837" width="140" height="143" rx="8" fill="#1e2127" stroke="#5a606b" stroke-width="1.5" />
+<rect x="192" y="845" width="124" height="103" rx="4" fill="#2b2f37" stroke="#5a606b" stroke-width="1" />
+<path d="M192 948 L240.0 886.95 L268.0 914.7 L289.0 892.5 L316 948" fill="none" stroke="#5a606b"/>
+<text x="254.0" y="857" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:11px;font-weight:normal" fill="#7d8590" text-anchor="middle">[DEMO cover]</text>
+<text x="192" y="968" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:13px;font-weight:normal" fill="#c9ced6" text-anchor="start">[DEMO title]</text>
+<g transform="translate(298,954) scale(0.75)" fill="none" stroke="#7d8590" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M14 4h6v6 M20 4l-9 9 M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></g>
+<text x="184" y="1000" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:11px;font-weight:normal" fill="#7d8590" text-anchor="start">hover −1px</text>
+<rect x="344" y="839" width="140" height="143" rx="8" fill="#1e2127" stroke="#5a606b" stroke-width="1.5" />
+<rect x="347" y="842" width="134" height="137" rx="6" fill="none" stroke="#000" stroke-opacity=".5" stroke-width="4"/>
+<rect x="352" y="847" width="124" height="103" rx="4" fill="#2b2f37" stroke="#5a606b" stroke-width="1" />
+<path d="M352 950 L400.0 888.95 L428.0 916.7 L449.0 894.5 L476 950" fill="none" stroke="#5a606b"/>
+<text x="414.0" y="859" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:11px;font-weight:normal" fill="#7d8590" text-anchor="middle">[DEMO cover]</text>
+<text x="352" y="970" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:13px;font-weight:normal" fill="#c9ced6" text-anchor="start">[DEMO title]</text>
+<g transform="translate(458,956) scale(0.75)" fill="none" stroke="#7d8590" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M14 4h6v6 M20 4l-9 9 M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></g>
+<text x="344" y="1000" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:11px;font-weight:normal" fill="#7d8590" text-anchor="start">กด −3px inset</text>
+<rect x="506" y="840" width="140" height="143" rx="8" fill="#0b0c0e"/>
+<rect x="504" y="836" width="140" height="143" rx="8" fill="#1e2127" stroke="#e8b64a" stroke-width="3" />
+<rect x="512" y="844" width="124" height="103" rx="4" fill="#2b2f37" stroke="#5a606b" stroke-width="1" />
+<path d="M512 947 L560.0 885.95 L588.0 913.7 L609.0 891.5 L636 947" fill="none" stroke="#5a606b"/>
+<text x="574.0" y="856" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:11px;font-weight:normal" fill="#7d8590" text-anchor="middle">[DEMO cover]</text>
+<text x="512" y="967" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:13px;font-weight:normal" fill="#c9ced6" text-anchor="start">[DEMO title]</text>
+<g transform="translate(618,953) scale(0.75)" fill="none" stroke="#7d8590" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M14 4h6v6 M20 4l-9 9 M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></g>
+<circle cx="630" cy="850" r="13" fill="#e8b64a"/>
+<g transform="translate(619,839) scale(0.9)" fill="none" stroke="#16181c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M5 12l5 5 9-10"/></g>
+<rect x="500" y="832" width="148" height="151" rx="11" fill="none" stroke="#e8b64a" stroke-opacity=".25" stroke-width="6"/>
+<text x="504" y="1000" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:11px;font-weight:normal" fill="#7d8590" text-anchor="start">เลือกแล้ว</text>
+<rect x="666" y="840" width="140" height="143" rx="8" fill="#0b0c0e"/>
+<rect x="664" y="836" width="140" height="143" rx="8" fill="#1e2127" stroke="#5a606b" stroke-width="1.5" />
+<rect x="672" y="844" width="124" height="103" rx="4" fill="#2b2f37" stroke="#5a606b" stroke-width="1" />
+<path d="M672 947 L720.0 885.95 L748.0 913.7 L769.0 891.5 L796 947" fill="none" stroke="#5a606b"/>
+<text x="734.0" y="856" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:11px;font-weight:normal" fill="#7d8590" text-anchor="middle">[DEMO cover]</text>
+<text x="672" y="967" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:13px;font-weight:normal" fill="#7d8590" text-anchor="start">[DEMO title]</text>
+<g transform="translate(778,953) scale(0.75)" fill="none" stroke="#7d8590" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M14 4h6v6 M20 4l-9 9 M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></g>
+<rect x="664" y="836" width="140" height="143" rx="8" fill="#16181c" fill-opacity=".62"/>
+<g transform="translate(718.0,871.5) scale(1.35)" fill="none" stroke="#c9ced6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M7 11V8a5 5 0 0 1 10 0v3 M5 11h14v9H5z"/></g>
+<text x="664" y="1000" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:11px;font-weight:normal" fill="#7d8590" text-anchor="start">กลุ่มตัวเอง</text>
+<rect x="826" y="840" width="140" height="143" rx="8" fill="#0b0c0e"/>
+<rect x="824" y="836" width="140" height="143" rx="8" fill="#1e2127" stroke="#5a606b" stroke-width="1.5" />
+<rect x="832" y="844" width="124" height="103" rx="4" fill="#23262d" stroke="#5a606b" stroke-width="1" stroke-dasharray="4 4" />
+<text x="894.0" y="899.5" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:20px;font-weight:bold" fill="#7d8590" text-anchor="middle">[DEMO #]</text>
+<text x="832" y="967" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:13px;font-weight:normal" fill="#c9ced6" text-anchor="start">[DEMO title]</text>
+<g transform="translate(938,953) scale(0.75)" fill="none" stroke="#7d8590" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M14 4h6v6 M20 4l-9 9 M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></g>
+<text x="824" y="1000" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:11px;font-weight:normal" fill="#7d8590" text-anchor="start">ไม่มีภาพ</text>
+<text x="24" y="1032" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:15px;font-weight:bold" fill="#c9ced6" text-anchor="start">COMMANDS · back / next / send</text>
+<rect x="26" y="1052" width="56" height="44" rx="10" fill="#0b0c0e"/>
+<rect x="24" y="1048" width="56" height="44" rx="10" fill="#2b2f37" stroke="#5a606b" stroke-width="1.5" />
+<g transform="translate(40,1058) scale(1)" fill="none" stroke="#c9ced6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M15 6l-6 6 6 6"/></g>
+<text x="24" y="1112" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:11px;font-weight:normal" fill="#7d8590" text-anchor="start">พัก</text>
+<rect x="126" y="1050" width="56" height="44" rx="10" fill="#0b0c0e"/>
+<rect x="124" y="1049" width="56" height="44" rx="10" fill="#2b2f37" stroke="#5a606b" stroke-width="1.5" />
+<g transform="translate(140,1059) scale(1)" fill="none" stroke="#c9ced6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M15 6l-6 6 6 6"/></g>
+<text x="124" y="1112" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:11px;font-weight:normal" fill="#7d8590" text-anchor="start">hover</text>
+<rect x="224" y="1051" width="56" height="44" rx="10" fill="#2b2f37" stroke="#5a606b" stroke-width="1.5" />
+<g transform="translate(240,1061) scale(1)" fill="none" stroke="#c9ced6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M15 6l-6 6 6 6"/></g>
+<text x="224" y="1112" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:11px;font-weight:normal" fill="#7d8590" text-anchor="start">กด</text>
+<rect x="326" y="1052" width="56" height="44" rx="10" fill="#0b0c0e"/>
+<rect x="324" y="1048" width="56" height="44" rx="10" fill="#1a1c21" stroke="#3a3f48" stroke-width="1.5" />
+<g transform="translate(340,1058) scale(1)" fill="none" stroke="#4a4f58" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M15 6l-6 6 6 6"/></g>
+<text x="324" y="1112" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:11px;font-weight:normal" fill="#7d8590" text-anchor="start">ข้อ 1: dim</text>
+<rect x="426" y="1052" width="56" height="44" rx="10" fill="#0b0c0e"/>
+<rect x="424" y="1048" width="56" height="44" rx="10" fill="#1a1c21" stroke="#3a3f48" stroke-width="1.5" />
+<g transform="translate(440,1058) scale(1)" fill="none" stroke="#4a4f58" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M9 6l6 6-6 6"/></g>
+<text x="424" y="1112" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:11px;font-weight:normal" fill="#7d8590" text-anchor="start">ยังไม่เลือก: dim</text>
+<rect x="562" y="1052" width="150" height="44" rx="10" fill="#0b0c0e"/>
+<rect x="560" y="1048" width="150" height="44" rx="10" fill="#e8b64a" stroke="#e8b64a" stroke-width="1.5" />
+<g transform="translate(576,1058) scale(1)" fill="none" stroke="#16181c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M4 12l16-8-6 16-3-7z"/></g>
+<text x="608" y="1076" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:15px;font-weight:bold" fill="#16181c" text-anchor="start">ส่งโหวต</text>
+<text x="560" y="1112" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:11px;font-weight:normal" fill="#7d8590" text-anchor="start">หน้าสรุปเท่านั้น: ปุ่มหลัก icon + คำ</text>
+<text x="24" y="1152" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:15px;font-weight:bold" fill="#c9ced6" text-anchor="start">SCREENS · ลำดับ  ① รหัส  →  ② รางวัล 1-4  →  ③ สรุป  →  ④ ส่งแล้ว</text>
+<rect x="24" y="1168" width="300" height="330" rx="10" fill="#121418" stroke="#3a3f48" stroke-width="1.5" />
+<text x="36" y="1190" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:13px;font-weight:normal" fill="#7d8590" text-anchor="start">① รหัสนักศึกษา</text>
+<text x="174" y="1260" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:17px;font-weight:bold" fill="#c9ced6" text-anchor="middle">[DEMO JAM TITLE]</text>
+<rect x="64" y="1298" width="220" height="48" rx="10" fill="#1e2127" stroke="#e8b64a" stroke-width="2" />
+<text x="80" y="1328" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:15px;font-weight:normal" fill="#7d8590" text-anchor="start">[DEMO 9 หลัก]</text>
+<rect x="148" y="1372" width="56" height="44" rx="10" fill="#0b0c0e"/>
+<rect x="146" y="1368" width="56" height="44" rx="10" fill="#2b2f37" stroke="#5a606b" stroke-width="1.5" />
+<g transform="translate(162,1378) scale(1)" fill="none" stroke="#c9ced6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M9 6l6 6-6 6"/></g>
+<text x="174" y="1458" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:11px;font-weight:normal" fill="#7d8590" text-anchor="middle">ไม่อยู่ในรายชื่อ: ช่องแดง + toast สั้น</text>
+<rect x="348" y="1168" width="300" height="330" rx="10" fill="#121418" stroke="#3a3f48" stroke-width="1.5" />
+<text x="360" y="1190" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:13px;font-weight:normal" fill="#7d8590" text-anchor="start">③ สรุป</text>
+<text x="364" y="1232" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:11px;font-weight:normal" fill="#7d8590" text-anchor="start">[DEMO award 1]</text>
+<rect x="364" y="1238" width="48" height="24" rx="4" fill="#2b2f37" stroke="#5a606b" stroke-width="1" />
+<text x="420" y="1255" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:13px;font-weight:normal" fill="#c9ced6" text-anchor="start">[DEMO title]</text>
+<g transform="translate(604,1236) scale(0.8)" fill="none" stroke="#7d8590" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M4 20h4l10-10-4-4L4 16z"/></g>
+<text x="364" y="1288" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:11px;font-weight:normal" fill="#7d8590" text-anchor="start">[DEMO award 2]</text>
+<rect x="364" y="1294" width="48" height="24" rx="4" fill="#2b2f37" stroke="#5a606b" stroke-width="1" />
+<text x="420" y="1311" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:13px;font-weight:normal" fill="#c9ced6" text-anchor="start">[DEMO title]</text>
+<g transform="translate(604,1292) scale(0.8)" fill="none" stroke="#7d8590" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M4 20h4l10-10-4-4L4 16z"/></g>
+<text x="364" y="1344" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:11px;font-weight:normal" fill="#7d8590" text-anchor="start">[DEMO award 3]</text>
+<rect x="364" y="1350" width="48" height="24" rx="4" fill="#2b2f37" stroke="#5a606b" stroke-width="1" />
+<text x="420" y="1367" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:13px;font-weight:normal" fill="#c9ced6" text-anchor="start">[DEMO title]</text>
+<g transform="translate(604,1348) scale(0.8)" fill="none" stroke="#7d8590" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M4 20h4l10-10-4-4L4 16z"/></g>
+<text x="364" y="1400" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:11px;font-weight:normal" fill="#7d8590" text-anchor="start">[DEMO award 4]</text>
+<rect x="364" y="1406" width="48" height="24" rx="4" fill="#2b2f37" stroke="#5a606b" stroke-width="1" />
+<text x="420" y="1423" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:13px;font-weight:normal" fill="#c9ced6" text-anchor="start">[DEMO title]</text>
+<g transform="translate(604,1404) scale(0.8)" fill="none" stroke="#7d8590" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M4 20h4l10-10-4-4L4 16z"/></g>
+<rect x="425" y="1444" width="150" height="44" rx="10" fill="#0b0c0e"/>
+<rect x="423" y="1440" width="150" height="44" rx="10" fill="#e8b64a" stroke="#e8b64a" stroke-width="1.5" />
+<g transform="translate(439,1450) scale(1)" fill="none" stroke="#16181c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M4 12l16-8-6 16-3-7z"/></g>
+<text x="471" y="1468" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:15px;font-weight:bold" fill="#16181c" text-anchor="start">ส่งโหวต</text>
+<rect x="672" y="1168" width="300" height="330" rx="10" fill="#121418" stroke="#3a3f48" stroke-width="1.5" />
+<text x="684" y="1190" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:13px;font-weight:normal" fill="#7d8590" text-anchor="start">④ ส่งแล้ว</text>
+<circle cx="822" cy="1308" r="44" fill="#e8b64a"/>
+<g transform="translate(794,1280) scale(2.3)" fill="none" stroke="#16181c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M5 12l5 5 9-10"/></g>
+<text x="822" y="1390" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:17px;font-weight:bold" fill="#c9ced6" text-anchor="middle">[DEMO ส่งแล้ว]</text>
+<text x="822" y="1418" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:11px;font-weight:normal" fill="#7d8590" text-anchor="middle">เปิดใหม่ = เห็นที่เลือกไว้ แก้ได้</text>
+<text x="24" y="1538" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:15px;font-weight:bold" fill="#c9ced6" text-anchor="start">MOBILE 390 px · grid 2 คอลัมน์ · commands ติดล่าง</text>
+<rect x="24" y="1554" width="195" height="390" rx="14" fill="#121418" stroke="#3a3f48" stroke-width="1.5" />
+<circle cx="64" cy="1578" r="8" fill="#e8b64a" stroke="#5a606b"/>
+<circle cx="102" cy="1578" r="8" fill="#1e2127" stroke="#5a606b"/>
+<circle cx="140" cy="1578" r="8" fill="#1e2127" stroke="#5a606b"/>
+<circle cx="178" cy="1578" r="8" fill="#1e2127" stroke="#5a606b"/>
+<text x="36" y="1610" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:13px;font-weight:bold" fill="#c9ced6" text-anchor="start">[DEMO award]</text>
+<rect x="34" y="1622" width="84" height="76" rx="6" fill="#1e2127" stroke="#5a606b" stroke-width="1.2" />
+<rect x="38" y="1626" width="76" height="52" rx="3" fill="#2b2f37" stroke="#5a606b" stroke-width="0.8" />
+<rect x="126" y="1622" width="84" height="76" rx="6" fill="#1e2127" stroke="#e8b64a" stroke-width="2" />
+<rect x="130" y="1626" width="76" height="52" rx="3" fill="#2b2f37" stroke="#5a606b" stroke-width="0.8" />
+<rect x="34" y="1706" width="84" height="76" rx="6" fill="#1e2127" stroke="#5a606b" stroke-width="1.2" />
+<rect x="38" y="1710" width="76" height="52" rx="3" fill="#2b2f37" stroke="#5a606b" stroke-width="0.8" />
+<rect x="126" y="1706" width="84" height="76" rx="6" fill="#1e2127" stroke="#5a606b" stroke-width="1.2" />
+<rect x="130" y="1710" width="76" height="52" rx="3" fill="#2b2f37" stroke="#5a606b" stroke-width="0.8" />
+<rect x="34" y="1790" width="84" height="76" rx="6" fill="#1e2127" stroke="#5a606b" stroke-width="1.2" />
+<rect x="38" y="1794" width="76" height="52" rx="3" fill="#2b2f37" stroke="#5a606b" stroke-width="0.8" />
+<rect x="126" y="1790" width="84" height="76" rx="6" fill="#1e2127" stroke="#5a606b" stroke-width="1.2" />
+<rect x="130" y="1794" width="76" height="52" rx="3" fill="#2b2f37" stroke="#5a606b" stroke-width="0.8" />
+<rect x="24" y="1888" width="195" height="56" rx="0" fill="#1a1c21" stroke="#3a3f48" stroke-width="1.5" />
+<g transform="translate(40,1904) scale(1)" fill="none" stroke="#c9ced6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M15 6l-6 6 6 6"/></g>
+<g transform="translate(179,1904) scale(1)" fill="none" stroke="#c9ced6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M9 6l6 6-6 6"/></g>
+<text x="250" y="1564" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:13px;font-weight:bold" fill="#8fb3e8" text-anchor="start">REFERENCES (pattern เท่านั้น)</text>
+<text x="250" y="1590" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:11px;font-weight:normal" fill="#c9ced6" text-anchor="start">• The Game Awards ballot: 1 โหวตต่อรางวัล, การ์ดภาพปก, สถานะ "Vote Placed"</text>
+<text x="250" y="1612" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:11px;font-weight:normal" fill="#c9ced6" text-anchor="start">• r/anime Awards voting UX: ทีละรางวัล + ตัวบอกความคืบหน้า, คิดเผื่อจอมือถือ</text>
+<text x="250" y="1634" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:11px;font-weight:normal" fill="#c9ced6" text-anchor="start">• itch.io jam entries: ภาพปกอัตราส่วน 630×500 เรียงเป็น grid</text>
+<text x="250" y="1656" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:11px;font-weight:normal" fill="#c9ced6" text-anchor="start">• Google Form เก่า ICT DESIGN JAM 2026 VOTE: 4 รางวัล, required, Submit</text>
+<text x="250" y="1678" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:11px;font-weight:normal" fill="#c9ced6" text-anchor="start">• z-ui: hover −1px / กด −3px inset 80-120 ms, ปุ่ม back/next เป็น icon</text>
+<text x="250" y="1700" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:11px;font-weight:normal" fill="#c9ced6" text-anchor="start">• สีทอง = "เลือกแล้ว" สีเดียวบนหน้า (TGA ใช้ทองบนพื้นดำ)</text>
+<text x="250" y="1734" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:13px;font-weight:bold" fill="#e8b64a" text-anchor="start">OPEN (รอ Koh)</text>
+<text x="250" y="1758" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:11px;font-weight:normal" fill="#c9ced6" text-anchor="start">• ห้ามโหวตกลุ่มตัวเอง? (ฟอร์มเก่าไม่มีข้อนี้ — โบเดา: ห้าม)</text>
+<text x="250" y="1780" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:11px;font-weight:normal" fill="#c9ced6" text-anchor="start">• ยืนยันตัวด้วยรหัสนักศึกษาจากชีต แทน Google sign-in</text>
+<text x="250" y="1802" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:11px;font-weight:normal" fill="#c9ced6" text-anchor="start">• 3 เกมไม่มีภาพในชีต (กลุ่ม 6, 7, 16) / แอนิเมชันมีภาพ 1 เรื่อง</text>
+<text x="250" y="1824" style="font-family:Loma,'Noto Sans Thai',sans-serif;font-size:11px;font-weight:normal" fill="#c9ced6" text-anchor="start">• ข้อความหัวรางวัลใช้ชื่อจากฟอร์มเก่า (ไทย + อังกฤษเล็ก)</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToyNjJlN2E5Ny0zNDBhLTQ2Y2UtYmRiNC0wNTFkYWMzYjJkMjIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaNAk802ZPVzeD0LVa9XolsYAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDozZjkxMmJjNS02YWRjLTQzM2EtYWQ1Mi1mNTI2NTNmZDFjYjFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo1fEPz77lKxjoPdhvRAEHVwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgggnfUU/Lcvcp2q01v2xEt5+C8W/u53UV4CjcWCnJV2o2kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaKlLQAlMYhFGt2V3XyxhxhgAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIHq/al+8DhE9CeY2i+mG/owSXsCW+17ex8y5xdqCEBNQZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GaSIZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjI2MmU3YTk3LTM0MGEtNDZjZS1iZGI0LTA1MWRhYzNiMmQyMi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmFlMmEzMjVhLWY3NzYtNDQwYy1iYWFjLWFlNGMyMzlkZmJlY3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCCd9RT8ty9ynarTW/bES3n4Lxb+7ndRXgKNxYKclXajaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg/wrhWpQdQnSHTN4bDdap9Ocy7BYms80+J9IVfXtXG9WiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg2MjW6vxqoC91MIoxtIJb8DlaftQ/lSZ4CMXbaIXf+TB0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQAf/s9zib1xEEZaYcKGv6cH5rBnrR9iGInwzITglYfFwmyzlzkCx4kYl5/+Re+IuDvKch8PbEv1VZtv/MB/ElaM=</c2pa:manifest></metadata></svg>

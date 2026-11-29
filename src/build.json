@@ -1,0 +1,56 @@
+{
+  "title": "ICT DESIGN JAM 2026 · Vote",
+  "lang": "th",
+  "port": true,
+  "out": "ICTJam_Vote",
+  "scheme": "plat",
+  "rig": "side2d",
+  "world": [],
+  "game": [
+    "vote_data.js",
+    "vote_art.js",
+    "vote_logic.js",
+    "game.js",
+    "vote_css.js",
+    "vote_ui.js",
+    "vote_cards.js",
+    "vote_events.js",
+    "vote_net.js"
+  ],
+  "fx": true,
+  "quality": "low",
+  "screens": [
+    {
+      "id": "sign",
+      "kind": "menu",
+      "selector": "#vt-sign",
+      "home": true,
+      "words": 20
+    },
+    {
+      "id": "id",
+      "kind": "menu",
+      "selector": "#vt-id",
+      "words": 20
+    },
+    {
+      "id": "award",
+      "kind": "menu",
+      "selector": "#vt-award",
+      "words": 60
+    },
+    {
+      "id": "review",
+      "kind": "menu",
+      "selector": "#vt-review",
+      "words": 40
+    },
+    {
+      "id": "done",
+      "kind": "menu",
+      "selector": "#vt-done",
+      "words": 10
+    }
+  ],
+  "prof": false
+}

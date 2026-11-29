@@ -1,0 +1,1 @@
+- 2026-11-29 first build: sign in, student id, 4 awards, review, send; poster theme; server Code.gs.
