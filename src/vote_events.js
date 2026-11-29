@@ -6,7 +6,19 @@ window.ZG = window.ZG || {};
   /* ---- ADAPTER : dom ---- */
   const TIP_GAP = 8;
   const NAV_KEYS = ["Space", "ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"];
+  const ERR_MS = 3200;
+  let errT = 0;
 
+  function showErr(text) {
+    const e = document.getElementById("vt-err");
+    e.querySelector("b").textContent = ZG.config.text.errTitle;
+    e.querySelector("span").textContent = text;
+    e.classList.add("show");
+    clearTimeout(errT);
+    errT = setTimeout(function () {
+      e.classList.remove("show");
+    }, ERR_MS);
+  }
   function state() {
     return window.__zg && window.__zg.state;
   }
@@ -23,7 +35,7 @@ window.ZG = window.ZG || {};
   function goNext(s) {
     if (!ZG.vote.next(s) && s.screen === ZG.vote.SCR_ID) {
       document.getElementById("vt-sid").classList.add("bad");
-      ZG.voteUi.showErr(ZG.config.text.errSid);
+      ZG.voteEvents.showErr(ZG.config.text.errSid);
     }
   }
   function onClick(ev) {
@@ -35,8 +47,10 @@ window.ZG = window.ZG || {};
     if (t.classList.contains("vt-card")) {
       const r = t.getBoundingClientRect();
       ZG.vote.pick(s, t.parentNode.getAttribute("data-id"), r.left + r.width / 2, r.top + r.height / 2);
-    } else if (t.hasAttribute("data-award") && (s.screen === ZG.vote.SCR_AWARD || s.screen === ZG.vote.SCR_REVIEW)) {
+    } else if (t.hasAttribute("data-award") && s.screen >= ZG.vote.SCR_AWARD && s.screen !== ZG.vote.SCR_DONE) {
       ZG.vote.goAward(s, Number(t.getAttribute("data-award")));
+    } else if (s.screen === ZG.vote.SCR_RESULTS && (t.id === "vt-back" || t.id === "vt-next")) {
+      ZG.voteResults.step(s, t.id === "vt-next" ? 1 : -1);
     } else if (t.id === "vt-back") {
       ZG.vote.back(s);
     } else if (t.id === "vt-next") {
@@ -152,5 +166,5 @@ window.ZG = window.ZG || {};
     ui.focus = s.focus;
   }
 
-  ZG.voteEvents = { wire, sync, focusMoved, digits, fade, themeTitles };
+  ZG.voteEvents = { wire, sync, focusMoved, digits, fade, themeTitles, showErr };
 })(window.ZG);

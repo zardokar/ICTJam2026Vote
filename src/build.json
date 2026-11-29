@@ -9,11 +9,13 @@
   "game": [
     "vote_data.js",
     "vote_art.js",
+    "vote_results.js",
     "vote_logic.js",
     "game.js",
     "vote_css.js",
     "vote_ui.js",
     "vote_cards.js",
+    "vote_results_ui.js",
     "vote_events.js",
     "vote_net.js"
   ],
@@ -24,7 +26,6 @@
       "id": "sign",
       "kind": "menu",
       "selector": "#vt-sign",
-      "home": true,
       "words": 20
     },
     {
@@ -50,6 +51,13 @@
       "kind": "menu",
       "selector": "#vt-done",
       "words": 10
+    },
+    {
+      "id": "results",
+      "kind": "menu",
+      "selector": "#vt-results",
+      "home": true,
+      "words": 120
     }
   ],
   "prof": false

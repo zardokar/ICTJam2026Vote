@@ -21,7 +21,7 @@ window.ZG = window.ZG || {};
     return u.indexOf(API_PREFIX) === 0 && u.slice(-5) === "/exec" && u.indexOf("?") < 0;
   }
   function err(text) {
-    ZG.voteUi.showErr(text);
+    ZG.voteEvents.showErr(text);
   }
   function boxNote(text) {
     const host = document.getElementById("vt-gsi");
@@ -116,6 +116,10 @@ window.ZG = window.ZG || {};
     net.api = setting("api", API_URL);
     if (net.api && !apiOk(net.api)) {
       net.api = "";
+    }
+    if (ZG.voteResults.CLOSED) {
+      ZG.voteResultsUi.start();
+      return;
     }
     if (window.location.protocol !== "https:" && window.location.hostname !== "localhost") {
       boxNote(ZG.config.text.errFile);

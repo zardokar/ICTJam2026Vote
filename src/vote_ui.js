@@ -7,9 +7,8 @@ window.ZG = window.ZG || {};
   const IC = { back: "M15 6l-6 6 6 6", next: "M9 6l6 6-6 6", check: "M5 12l5 5 9-10", send: "M4 12l16-8-6 16-3-7z",
     edit: "M4 20h4l10-10-4-4L4 16z M13.5 6.5l4 4", user: "M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8z M4 21a8 8 0 0 1 16 0",
     link: "M14 4h6v6 M20 4l-9 9 M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" };
-  const NAMES = ["sign", "id", "award", "review", "done"];
-  const ERR_MS = 3200;
-  const ui = { root: null, s: null, award: -1, focus: -1, screen: -1, errT: 0 };
+  const NAMES = ["sign", "id", "award", "review", "done", "results"];
+  const ui = { root: null, s: null, award: -1, focus: -1, screen: -1 };
 
   function svg(name) {
     return "<svg class=\"vt-ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"" + IC[name] + "\"/></svg>";
@@ -105,7 +104,10 @@ window.ZG = window.ZG || {};
     const root = el("div", "", document.body);
     root.id = "vt";
     buildTop(T, A, el("header", "vt-top", root));
-    buildScreens(T, A, el("main", "vt-main", root));
+    const main = el("main", "vt-main", root);
+    buildScreens(T, A, main);
+    ZG.voteResultsUi.build(main);
+    ZG.voteCards.loadCovers(ui);
     const cmd = el("footer", "vt-cmd", root);
     btn("vt-btn", "back", T.back, cmd).id = "vt-back";
     el("div", "vt-chip", cmd).id = "vt-chip";
@@ -122,22 +124,13 @@ window.ZG = window.ZG || {};
     ui.root = root;
     ZG.voteEvents.wire(ui);
   }
-  function showErr(text) {
-    const e = document.getElementById("vt-err");
-    e.querySelector("b").textContent = ZG.config.text.errTitle;
-    e.querySelector("span").textContent = text;
-    e.classList.add("show");
-    clearTimeout(ui.errT);
-    ui.errT = setTimeout(function () {
-      e.classList.remove("show");
-    }, ERR_MS);
-  }
   function render(s) {
     const T = ZG.config.text;
     ui.root.setAttribute("data-screen", NAMES[s.screen]);
     ui.root.querySelectorAll(".vt-pip").forEach(function (p, i) {
-      p.className = "vt-pip" + (s.picks[i] !== "" ? " done" : "") + (s.screen === 2 && s.award === i ? " cur" : "");
-      p.innerHTML = s.picks[i] !== "" ? svg("check") : String(i + 1);
+      const res = s.screen === 5;
+      p.className = "vt-pip" + (s.picks[i] !== "" && !res ? " done" : "") + ((s.screen === 2 || res) && s.award === i ? " cur" : "");
+      p.innerHTML = s.picks[i] !== "" && !res ? svg("check") : String(i + 1);
     });
     const acct = ui.root.querySelector(".vt-acct");
     acct.querySelector("span").textContent = s.email;
@@ -154,9 +147,13 @@ window.ZG = window.ZG || {};
       ZG.voteCards.rows(s, document.getElementById("vt-list"));
     }
     ZG.voteCards.chip(s, document.getElementById("vt-chip"));
-    document.getElementById("vt-back").disabled = s.busy;
+    const closed = s.screen === ZG.vote.SCR_RESULTS;
+    if (closed) {
+      ZG.voteResultsUi.render(s);
+    }
+    document.getElementById("vt-back").disabled = s.busy || (closed && !ZG.voteResults.canStep(s, -1));
     const next = document.getElementById("vt-next");
-    const can = ZG.vote.canNext(s);
+    const can = closed ? ZG.voteResults.canStep(s, 1) : ZG.vote.canNext(s);
     if (can && next.disabled && s.screen === ZG.vote.SCR_AWARD) {
       next.classList.remove("pop");
       void next.offsetWidth;
@@ -195,5 +192,5 @@ window.ZG = window.ZG || {};
     });
   }
 
-  ZG.voteUi = { ui, svg, el, btn, showErr };
+  ZG.voteUi = { ui, svg, el, btn };
 })(window.ZG);

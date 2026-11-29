@@ -8,9 +8,28 @@ window.ZG = window.ZG || {};
       return e.id === id;
     })[0] || null;
   }
+  // covers/index.js lists the cover files that exist (written by tools/update_covers.py): no request for a missing one
+  function loadCovers(ui) {
+    const sc = document.createElement("script");
+    sc.src = ZG.voteArt.covers + "index.js";
+    sc.onload = function () {
+      const s = window.__zg && window.__zg.state;
+      ui.award = -99;
+      if (s) {
+        s.dirty = true;
+      }
+    };
+    document.head.appendChild(sc);
+  }
   // the cover file of an entry; no file (404) -> the group number in its place
   function cover(e, parent) {
     const U = ZG.voteUi;
+    const ids = window.ZG_COVERS;
+    if (!ids || ids.indexOf(e.id) < 0) {
+      const d = U.el("div", "vt-cover vt-noimg", parent);
+      d.textContent = "#" + e.n;
+      return d;
+    }
     const img = U.el("img", "vt-cover", parent);
     img.alt = "";
     img.loading = "lazy";
@@ -87,6 +106,10 @@ window.ZG = window.ZG || {};
     host.setAttribute("data-id", key);
     host.textContent = "";
     if (e) {
+      if (!window.ZG_COVERS || window.ZG_COVERS.indexOf(e.id) < 0) {
+        ZG.voteUi.el("span", "", host).textContent = e.title;
+        return;
+      }
       const img = ZG.voteUi.el("img", "", host);
       img.alt = "";
       img.onerror = function () {
@@ -97,5 +120,5 @@ window.ZG = window.ZG || {};
     }
   }
 
-  ZG.voteCards = { byId, cover, grid, rows, chip };
+  ZG.voteCards = { byId, cover, grid, rows, chip, loadCovers };
 })(window.ZG);

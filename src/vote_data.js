@@ -13,7 +13,7 @@ ZG.configure({
     errCfg: "ยังไม่ได้ตั้งค่าระบบโหวต", errFile: "ต้องเปิดผ่านเว็บ https", errGsi: "โหลดปุ่ม Google ไม่ได้",
     errNet: "ส่งไม่สำเร็จ ลองอีกครั้ง", errToken: "ล็อกอินหมดอายุ ล็อกอินใหม่", errSid: "รหัสไม่ถูกต้อง",
     errClosed: "ปิดโหวตแล้ว", errPick: "เลือกไม่ครบ", errDone: "Gmail นี้โหวตไปแล้ว",
-    warnOnce: "ส่งแล้วแก้ไม่ได้",
+    warnOnce: "ส่งแล้วแก้ไม่ได้", liveLine: "ปิดโหวตแล้ว · {n} บัตร · ผล ณ {at} น.", loading: "กำลังโหลดผล", results: "ผลโหวต", everyone: "ผลงานทั้งหมด",
     labels: { plat: { moveX: "เลื่อน", moveY: "ขึ้น / ลง", jump: "เลือก" } },
     keys: { Space: "Space" }
   }

@@ -98,6 +98,9 @@ def main():
         img.save(os.path.join(o.covers, cid + ".jpg"), "JPEG", quality=80, optimize=True)
         known[h] = cid
     json.dump(known, open(src_path, "w"), indent=1, sort_keys=True)
+    ids = sorted(f[:-4] for f in os.listdir(o.covers) if f.endswith(".jpg"))
+    with open(os.path.join(o.covers, "index.js"), "w") as f:  # the page asks only for covers listed here
+        f.write("window.ZG_COVERS = %s;\n" % json.dumps(ids))
     print("written:", " ".join(sorted(seen)))
 
 

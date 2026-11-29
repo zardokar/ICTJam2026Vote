@@ -5,7 +5,32 @@ window.__spec = async function (world) {
   const V = ZG.vote;
   world.state = ZG.game.init(world.ctx);
   const s = world.state;
-  out.push(["the page opens on sign in with no pick", s.screen === V.SCR_SIGN && s.picks.join("") === ""]);
+  const R = ZG.voteResults;
+  out.push(["voting closed: the page opens on the four winners", s.screen === V.SCR_RESULTS && s.award === -1]);
+  out.push(["results: back is dim on the winners; next walks awards 1-4, then every entry, then stops",
+    !R.canStep(s, -1) && R.step(s, 1) && s.award === 0 && R.step(s, 1) && R.step(s, 1) && R.step(s, 1) &&
+    R.step(s, 1) && s.award === 4 && !R.step(s, 1)]);
+  const sn = R.SNAPSHOT;
+  out.push(["snapshot: 75 ballots, every award counts 75 votes", sn.ballots === 75 && ["a1", "a2", "a3", "a4"].every(function (k) {
+    return Object.keys(sn.counts[k]).reduce(function (t, id) {
+      return t + sn.counts[k][id];
+    }, 0) === 75;
+  })]);
+  out.push(["snapshot winners: HUSS HUSS HUSS, Say Aaah!, XOII, PARALLAX", ["a1", "a2", "a3", "a4"].map(function (k, i) {
+    return R.rows(sn.counts[k], i < 3 ? "G" : "A")[0].title;
+  }).join("|") === "HUSS HUSS HUSS|Say Aaah!|XOII|PARALLAX"]);
+  R.cheer(s, 100, 100);
+  out.push(["a winner landing throws sparkles", s.bursts.length === 1 && s.bursts[0].n > 0]);
+  s.bursts = [];
+  V.goAward(s, 1);
+  out.push(["results: a pip opens that award", s.screen === V.SCR_RESULTS && s.award === 1]);
+  const rr = R.rows({ G1: 34, G3: 7, G12: 7, G2: 0 }, "G");
+  out.push(["results: most votes first, a tie shares a rank, 0 votes has no rank", rr[0].id === "G1" && rr[0].top &&
+    rr[1].rank === 2 && rr[2].rank === 2 && rr[1].votes === 7 && rr[3].rank === 0 && rr.length === 19]);
+  out.push(["results: the animation award lists the 5 animations", R.rows({}, "A").length === 5]);
+  s.screen = V.SCR_SIGN;
+  s.award = 0;
+  out.push(["(vote flow, kept for reopening) sign in with no pick", s.screen === V.SCR_SIGN && s.picks.join("") === ""]);
   out.push(["a 9-digit id passes, letters / 3 digits / 11 digits do not",
     V.sidOk("123456789") && V.sidOk("12345678") && !V.sidOk("68a310333") && !V.sidOk("681") && !V.sidOk("12345678901")]);
   V.signedIn(s, "demo@example.com");

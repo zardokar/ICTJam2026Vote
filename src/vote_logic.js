@@ -21,6 +21,7 @@ window.ZG = window.ZG || {};
   const SCR_AWARD = 2;
   const SCR_REVIEW = 3;
   const SCR_DONE = 4;
+  const SCR_RESULTS = 5;          // voting closed (Koh 16:27): the page opens on the results
   const SID_MIN = 6;               // the shortest id in the sheet is 6 digits (Animation group 1), the longest 9
   const SID_MAX = 10;
   const BURST_N = 12;              // sparkles per pick (poster's orange / yellow stars)
@@ -28,7 +29,8 @@ window.ZG = window.ZG || {};
 
   /* ---- LOGICAL ---- */
   function create() {
-    return { t: 0.0, screen: SCR_SIGN, award: 0, picks: ["", "", "", ""], focus: 0, cols: 5, sid: "", email: "",
+    return { t: 0.0, screen: ZG.voteResults.CLOSED ? SCR_RESULTS : SCR_SIGN,
+      award: ZG.voteResults.CLOSED ? -1 : 0, picks: ["", "", "", ""], focus: 0, cols: 5, sid: "", email: "",
       typing: false, busy: false, sent: false, dirty: true, sparks: [], bursts: [], heldX: 0, heldY: 0, fx: 0.0,
       fy: 0.0, vw: 1280.0, vh: 720.0, picksMade: 0 };
   }
@@ -99,7 +101,7 @@ window.ZG = window.ZG || {};
     return true;
   }
   function back(s) {
-    if (s.busy || s.screen === SCR_SIGN || s.screen === SCR_DONE) {
+    if (s.busy || s.screen === SCR_SIGN || s.screen === SCR_DONE || s.screen === SCR_RESULTS) {
       return false;
     }
     if (s.screen === SCR_ID) {
@@ -114,7 +116,10 @@ window.ZG = window.ZG || {};
     return true;
   }
   function goAward(s, i) {
-    if (!s.busy && !s.sent) {
+    if (s.screen === SCR_RESULTS) {
+      s.award = i;
+      s.dirty = true;
+    } else if (!s.busy && !s.sent) {
       go(s, SCR_AWARD, i);
     }
   }
@@ -185,6 +190,6 @@ window.ZG = window.ZG || {};
     }
     return false;
   }
-  ZG.vote = { SCR_SIGN, SCR_ID, SCR_AWARD, SCR_REVIEW, SCR_DONE, create, list, sidOk, allPicked, canNext, next,
+  ZG.vote = { SCR_SIGN, SCR_ID, SCR_AWARD, SCR_REVIEW, SCR_DONE, SCR_RESULTS, create, list, sidOk, allPicked, canNext, next,
     back, pick, goAward, goSign, signOut, alreadySent, signedIn, sentOk, keys };
 })(window.ZG);
