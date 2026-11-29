@@ -5,8 +5,8 @@ window.ZG = window.ZG || {};
 (function (ZG) {
   "use strict";
   /* ---- ADAPTER : dom ---- */
-  const CLIENT_ID = "";
-  const API_URL = "";
+  const CLIENT_ID = "960090324374-egb47hl6nbodd3cehootdbcb4copugqq.apps.googleusercontent.com";
+  const API_URL = "https://script.google.com/macros/s/AKfycbxfKtOXABHez9ccMFhXvZo1F5sAVjCIqR59x8K3QQYz5zepTTmAes_3dfpOcpua_nqpfA/exec";
   const GSI_SRC = "https://accounts.google.com/gsi/client";
   const API_PREFIX = "https://script.google.com/macros/s/";
   const TIMEOUT_MS = 15000;
