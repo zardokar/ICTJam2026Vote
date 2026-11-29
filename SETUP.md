@@ -71,3 +71,17 @@ itch.io ไม่แนะนำ: หน้าอยู่ใน iframe ปุ�
 
 ผล: โหวตทั้งหมดถูก**คัดลอกไปแท็บใหม่ `reset_<วันที่_เวลา>` ก่อน** แล้ว Sheet1 เหลือแค่หัวตาราง (กู้คืนได้จากแท็บนั้น)
 ถ้ารหัสหลุด: Apps Script → Project Settings → Script Properties → แก้ค่า `ADMIN_KEY` เป็นค่าใหม่ แล้วแก้ใน .bat ตาม
+
+## ภาพปก (Koh 14:24)
+
+ภาพปกเป็นไฟล์ `covers/<id>.jpg` ใน repo (G1–G19 = เกม, A1–A5 = แอนิเมชัน) หน้าเว็บโหลดตอนเปิด ไม่ต้อง build ใหม่
+ผลงานที่ไม่มีไฟล์จะขึ้นเลขกลุ่มแทน
+
+นักศึกษาวางรูปใหม่ในชีตแล้ว: บอก "อัปเดตรูป" กับ Claude หรือรันเอง (ต้องมี Python + Pillow + openpyxl)
+
+```
+python src/tools/update_covers.py covers                # ดู covers/_board.png ก่อน ภาพ NEW = ภาพใหม่ ตรวจว่าตรงกลุ่ม
+python src/tools/update_covers.py covers --write        # เขียนไฟล์ (ภาพที่วางผิดแถว: --fix <hash>=G3)
+```
+
+แล้ว commit + push โฟลเดอร์ `covers/`

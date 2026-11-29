@@ -8,19 +8,20 @@ window.ZG = window.ZG || {};
       return e.id === id;
     })[0] || null;
   }
+  // the cover file of an entry; no file (404) -> the group number in its place
   function cover(e, parent) {
     const U = ZG.voteUi;
-    const src = ZG.voteArt.thumbs[e.id];
-    if (src) {
-      const img = U.el("img", "vt-cover", parent);
-      img.src = src;
-      img.alt = "";
-      img.loading = "lazy";
-      return img;
-    }
-    const d = U.el("div", "vt-cover vt-noimg", parent);
-    d.textContent = "#" + e.n;
-    return d;
+    const img = U.el("img", "vt-cover", parent);
+    img.alt = "";
+    img.loading = "lazy";
+    img.onerror = function () {
+      const d = document.createElement("div");
+      d.className = "vt-cover vt-noimg";
+      d.textContent = "#" + e.n;
+      img.replaceWith(d);
+    };
+    img.src = ZG.voteArt.covers + e.id + ".jpg";
+    return img;
   }
   function cell(e, host) {
     const U = ZG.voteUi;
@@ -86,12 +87,12 @@ window.ZG = window.ZG || {};
     host.setAttribute("data-id", key);
     host.textContent = "";
     if (e) {
-      const src = ZG.voteArt.thumbs[e.id];
-      if (src) {
-        const img = ZG.voteUi.el("img", "", host);
-        img.src = src;
-        img.alt = "";
-      }
+      const img = ZG.voteUi.el("img", "", host);
+      img.alt = "";
+      img.onerror = function () {
+        img.remove();
+      };
+      img.src = ZG.voteArt.covers + e.id + ".jpg";
       ZG.voteUi.el("span", "", host).textContent = e.title;
     }
   }
