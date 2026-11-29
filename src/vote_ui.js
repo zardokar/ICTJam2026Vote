@@ -88,7 +88,9 @@ window.ZG = window.ZG || {};
     el("div", "vt-grid", aw).id = "vt-grid";
     aw.querySelector(".vt-grid").setAttribute("data-zg-focus", "");
     const rv = screen("vt-review", "", main);
-    el("h2", "vt-h", el("header", "vt-head", rv)).textContent = T.review;
+    const rh = el("header", "vt-head", rv);
+    el("h2", "vt-h", rh).textContent = T.review;
+    el("p", "vt-warn", rh).textContent = T.warnOnce;
     el("div", "vt-list", rv).id = "vt-list";
     rv.querySelector(".vt-list").setAttribute("data-zg-focus", "");
     const dn = screen("vt-done", "vt-done", main);
@@ -96,7 +98,6 @@ window.ZG = window.ZG || {};
     big.innerHTML = svg("check");
     big.setAttribute("data-zg-focus", "");
     el("h2", "vt-h", dn).textContent = T.sent;
-    btn("vt-edit", "edit", T.editVote, dn).id = "vt-again";
   }
   function build() {
     const T = ZG.config.text;
@@ -154,7 +155,14 @@ window.ZG = window.ZG || {};
     }
     ZG.voteCards.chip(s, document.getElementById("vt-chip"));
     document.getElementById("vt-back").disabled = s.busy;
-    document.getElementById("vt-next").disabled = !ZG.vote.canNext(s);
+    const next = document.getElementById("vt-next");
+    const can = ZG.vote.canNext(s);
+    if (can && next.disabled && s.screen === ZG.vote.SCR_AWARD) {
+      next.classList.remove("pop");
+      void next.offsetWidth;
+      next.classList.add("pop");
+    }
+    next.disabled = !can;
     const send = document.getElementById("vt-send");
     send.disabled = !ZG.vote.canNext(s);
     send.querySelector("span").textContent = s.busy ? T.sending : T.send;

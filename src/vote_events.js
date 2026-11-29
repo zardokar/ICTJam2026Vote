@@ -37,7 +37,7 @@ window.ZG = window.ZG || {};
       ZG.vote.pick(s, t.parentNode.getAttribute("data-id"), r.left + r.width / 2, r.top + r.height / 2);
     } else if (t.hasAttribute("data-award") && (s.screen === ZG.vote.SCR_AWARD || s.screen === ZG.vote.SCR_REVIEW)) {
       ZG.vote.goAward(s, Number(t.getAttribute("data-award")));
-    } else if (t.id === "vt-back" || t.id === "vt-again") {
+    } else if (t.id === "vt-back") {
       ZG.vote.back(s);
     } else if (t.id === "vt-next") {
       goNext(s);

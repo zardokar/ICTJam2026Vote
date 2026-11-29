@@ -53,6 +53,13 @@ window.__spec = async function (world) {
   s.sid = "123456789";
   V.signedIn(s, "again@example.com");
   out.push(["signing in again with a full ballot opens the review", s.screen === V.SCR_REVIEW]);
+  V.sentOk(s);
+  const kept = s.picks.join(",");
+  V.pick(s, "G9", 0, 0);
+  out.push(["a sent ballot is final: no back, no new pick", V.back(s) === false && s.screen === V.SCR_DONE && s.picks.join(",") === kept]);
+  V.signOut(s);
+  V.alreadySent(s);
+  out.push(["a Gmail that already voted lands on the done screen", s.screen === V.SCR_DONE && s.sent === true]);
   world.forced = null;
   world.state = ZG.game.init(world.ctx);
   return out;

@@ -56,6 +56,11 @@ window.ZG = window.ZG || {};
   }
   // the saved ballot fills only what this visit has not chosen yet
   function applyHello(s, res) {
+    if (res && res.ok && res.done && res.picks) {
+      s.picks = ZG.voteData.AWARDS.map(function (a) {
+        return typeof res.picks[a.id] === "string" ? res.picks[a.id] : "";
+      });
+    }
     if (res && res.ok && res.sid && s.sid === "") {
       s.sid = String(res.sid);
     }
@@ -88,7 +93,12 @@ window.ZG = window.ZG || {};
         return;
       }
       applyHello(s, res);
-      ZG.vote.signedIn(s, email);
+      s.email = email;
+      if (res && res.ok && res.done) {
+        ZG.vote.alreadySent(s);
+      } else {
+        ZG.vote.signedIn(s, email);
+      }
     }).catch(function () {
       s.busy = false;
       ZG.vote.signedIn(s, email);
@@ -142,6 +152,9 @@ window.ZG = window.ZG || {};
       s.dirty = true;
       if (res && res.ok) {
         ZG.vote.sentOk(s);
+      } else if (res && res.err === "done") {
+        err(ZG.config.text.errDone);
+        ZG.vote.alreadySent(s);
       } else if (res && res.err === "token") {
         err(ZG.config.text.errToken);
         ZG.vote.goSign(s);

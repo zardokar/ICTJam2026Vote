@@ -12,7 +12,7 @@ window.ZG = window.ZG || {};
     heldX: "int", heldY: "int", fx: "num", fy: "num", vw: "num", vh: "num", picksMade: "int" };
   const Vote = { __module: "vote", create: "fn():Ballot", list: "fn(Ballot):Entry[]", sidOk: "fn(str):bool",
     allPicked: "fn(Ballot):bool", canNext: "fn(Ballot):bool", next: "fn(Ballot):bool", back: "fn(Ballot):bool",
-    pick: "fn(Ballot, str, num, num):void", goAward: "fn(Ballot, int):void", goSign: "fn(Ballot):void", signOut: "fn(Ballot):void", signedIn: "fn(Ballot, str):void",
+    pick: "fn(Ballot, str, num, num):void", goAward: "fn(Ballot, int):void", goSign: "fn(Ballot):void", signOut: "fn(Ballot):void", alreadySent: "fn(Ballot):void", signedIn: "fn(Ballot, str):void",
     sentOk: "fn(Ballot):void", keys: "fn(Ballot, IntentPlat?):bool" };
 
   /* ---- SETTINGS ---- */
@@ -99,7 +99,7 @@ window.ZG = window.ZG || {};
     return true;
   }
   function back(s) {
-    if (s.busy || s.screen === SCR_SIGN) {
+    if (s.busy || s.screen === SCR_SIGN || s.screen === SCR_DONE) {
       return false;
     }
     if (s.screen === SCR_ID) {
@@ -108,22 +108,20 @@ window.ZG = window.ZG || {};
       go(s, SCR_ID, 0);
     } else if (s.screen === SCR_AWARD) {
       go(s, SCR_AWARD, s.award - 1);
-    } else if (s.screen === SCR_REVIEW) {
-      go(s, SCR_AWARD, ZG.voteData.AWARDS.length - 1);
     } else {
-      go(s, SCR_REVIEW, 0);
+      go(s, SCR_AWARD, ZG.voteData.AWARDS.length - 1);
     }
     return true;
   }
   function goAward(s, i) {
-    if (!s.busy) {
+    if (!s.busy && !s.sent) {
       go(s, SCR_AWARD, i);
     }
   }
   function pick(s, id, x, y) {
     const l = list(s);
     for (let i = 0; i < l.length; i++) {
-      if (l[i].id === id && !s.busy) {
+      if (l[i].id === id && !s.busy && !s.sent) {
         s.picks[s.award] = id;
         s.focus = i;
         s.picksMade += 1;
@@ -150,6 +148,12 @@ window.ZG = window.ZG || {};
     s.sent = false;
     s.busy = false;
     go(s, SCR_SIGN, 0);
+  }
+  // Koh 13:40: a ballot once sent is final (one Gmail, one send); signing in again shows the done screen
+  function alreadySent(s) {
+    s.sent = true;
+    s.busy = false;
+    go(s, SCR_DONE, 0);
   }
   function sentOk(s) {
     s.busy = false;
@@ -182,5 +186,5 @@ window.ZG = window.ZG || {};
     return false;
   }
   ZG.vote = { SCR_SIGN, SCR_ID, SCR_AWARD, SCR_REVIEW, SCR_DONE, create, list, sidOk, allPicked, canNext, next,
-    back, pick, goAward, goSign, signOut, signedIn, sentOk, keys };
+    back, pick, goAward, goSign, signOut, alreadySent, signedIn, sentOk, keys };
 })(window.ZG);
