@@ -67,7 +67,7 @@ itch.io ไม่แนะนำ: หน้าอยู่ใน iframe ปุ�
 
 1. รัน `setup()` แล้วเปิด **Executions** (หรือ Logs) จะเห็น `ADMIN_KEY for reset_votes.bat: …` รหัสนี้เก็บใน Script Properties
 2. เปิด `reset_votes.bat` ด้วย Notepad ใส่ `API_URL` (Web app URL) และ `ADMIN_KEY` แล้วบันทึก
-3. ดับเบิลคลิก → พิมพ์ `RESET` (ตัวใหญ่) → Enter
+3. ดับเบิลคลิก → พิมพ์ `y` → Enter (ตัวอื่น = ยกเลิก)
 
 ผล: โหวตทั้งหมดถูก**คัดลอกไปแท็บใหม่ `reset_<วันที่_เวลา>` ก่อน** แล้ว Sheet1 เหลือแค่หัวตาราง (กู้คืนได้จากแท็บนั้น)
 ถ้ารหัสหลุด: Apps Script → Project Settings → Script Properties → แก้ค่า `ADMIN_KEY` เป็นค่าใหม่ แล้วแก้ใน .bat ตาม
