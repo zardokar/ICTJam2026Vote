@@ -16,6 +16,7 @@
     "vote_ui.js",
     "vote_cards.js",
     "vote_results_ui.js",
+    "vote_reveal_ui.js",
     "vote_events.js",
     "vote_net.js"
   ],

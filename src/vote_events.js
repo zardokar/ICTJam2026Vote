@@ -49,8 +49,8 @@ window.ZG = window.ZG || {};
       ZG.vote.pick(s, t.parentNode.getAttribute("data-id"), r.left + r.width / 2, r.top + r.height / 2);
     } else if (t.hasAttribute("data-award") && s.screen >= ZG.vote.SCR_AWARD && s.screen !== ZG.vote.SCR_DONE) {
       ZG.vote.goAward(s, Number(t.getAttribute("data-award")));
-    } else if (s.screen === ZG.vote.SCR_RESULTS && (t.id === "vt-back" || t.id === "vt-next")) {
-      ZG.voteResults.step(s, t.id === "vt-next" ? 1 : -1);
+    } else if (s.screen === ZG.vote.SCR_RESULTS && (t.id === "vt-back" || t.id === "vt-next" || t.id === "vt-go")) {
+      ZG.voteRevealUi.nav(s, t.id);
     } else if (t.id === "vt-back") {
       ZG.vote.back(s);
     } else if (t.id === "vt-next") {

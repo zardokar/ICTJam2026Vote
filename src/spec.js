@@ -6,10 +6,14 @@ window.__spec = async function (world) {
   world.state = ZG.game.init(world.ctx);
   const s = world.state;
   const R = ZG.voteResults;
-  out.push(["voting closed: the page opens on the four winners", s.screen === V.SCR_RESULTS && s.award === -1]);
-  out.push(["results: back is dim on the winners; next walks awards 1-4, then every entry, then stops",
-    !R.canStep(s, -1) && R.step(s, 1) && s.award === 0 && R.step(s, 1) && R.step(s, 1) && R.step(s, 1) &&
-    R.step(s, 1) && s.award === 4 && !R.step(s, 1)]);
+  out.push(["voting closed: the page opens on the reveal of award 1", s.screen === V.SCR_RESULTS &&
+    s.award === R.FIRST_VIEW && R.FIRST_VIEW === -5]);
+  let steps = 0;
+  while (R.step(s, 1)) {
+    steps += 1;
+  }
+  out.push(["results: back is dim on the first reveal; next walks 4 reveals, winners, 4 rankings, everyone",
+    !R.canStep({ award: R.FIRST_VIEW }, -1) && steps === 9 && s.award === 4]);
   const sn = R.SNAPSHOT;
   out.push(["snapshot: 75 ballots, every award counts 75 votes", sn.ballots === 75 && ["a1", "a2", "a3", "a4"].every(function (k) {
     return Object.keys(sn.counts[k]).reduce(function (t, id) {
@@ -23,7 +27,7 @@ window.__spec = async function (world) {
   out.push(["a winner landing throws sparkles", s.bursts.length === 1 && s.bursts[0].n > 0]);
   s.bursts = [];
   V.goAward(s, 1);
-  out.push(["results: a pip opens that award", s.screen === V.SCR_RESULTS && s.award === 1]);
+  out.push(["results: a pip opens that award's ranking", s.screen === V.SCR_RESULTS && s.award === 1]);
   const rr = R.rows({ G1: 34, G3: 7, G12: 7, G2: 0 }, "G");
   out.push(["results: most votes first, ranks 1, 2, 3 never repeat, 0 votes has no rank", rr[0].id === "G1" &&
     rr[0].top && rr[1].rank === 2 && rr[2].rank === 3 && rr[1].votes === 7 && !rr[1].top && rr[3].rank === 0 &&

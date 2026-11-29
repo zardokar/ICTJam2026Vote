@@ -109,6 +109,9 @@ window.ZG = window.ZG || {};
     document.getElementById("vt-ren").textContent = en;
   }
   function render(s) {
+    if (ZG.voteRevealUi.busy()) {
+      return;
+    }
     const T = ZG.config.text;
     const d = live.data;
     const host = document.getElementById("vt-rlist");
@@ -119,6 +122,12 @@ window.ZG = window.ZG || {};
     live.shown = s.award;
     host.textContent = "";
     document.getElementById("vt-rlive").textContent = ZG.util.fillText(T.liveLine, { n: String(d.ballots), at: live.at });
+    if (ZG.voteRevealUi.isReveal(s)) {
+      const r = ZG.voteData.AWARDS[s.award - ZG.voteResults.FIRST_VIEW];
+      heads(r.name, r.en);
+      ZG.voteRevealUi.render(s, host);
+      return;
+    }
     if (s.award < 0) {
       heads(T.results, "");
       winners(host, animate);
@@ -146,6 +155,7 @@ window.ZG = window.ZG || {};
   function start() {
     live.data = ZG.voteResults.SNAPSHOT;
     live.at = ZG.voteResults.SNAPSHOT.at;
+    ZG.voteRevealUi.start();
     setTimeout(function () {
       const s = window.__zg && window.__zg.state;
       live.late = true;

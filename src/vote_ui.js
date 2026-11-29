@@ -129,7 +129,7 @@ window.ZG = window.ZG || {};
     ui.root.setAttribute("data-screen", NAMES[s.screen]);
     ui.root.querySelectorAll(".vt-pip").forEach(function (p, i) {
       const res = s.screen === 5;
-      p.className = "vt-pip" + (s.picks[i] !== "" && !res ? " done" : "") + ((s.screen === 2 || res) && s.award === i ? " cur" : "");
+      p.className = "vt-pip" + (s.picks[i] !== "" && !res ? " done" : "") + ((s.screen === 2 || res) && (s.award === i || s.award - ZG.voteResults.FIRST_VIEW === i) ? " cur" : "");
       p.innerHTML = s.picks[i] !== "" && !res ? svg("check") : String(i + 1);
     });
     const acct = ui.root.querySelector(".vt-acct");

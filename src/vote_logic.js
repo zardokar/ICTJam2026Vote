@@ -30,7 +30,7 @@ window.ZG = window.ZG || {};
   /* ---- LOGICAL ---- */
   function create() {
     return { t: 0.0, screen: ZG.voteResults.CLOSED ? SCR_RESULTS : SCR_SIGN,
-      award: ZG.voteResults.CLOSED ? -1 : 0, picks: ["", "", "", ""], focus: 0, cols: 5, sid: "", email: "",
+      award: ZG.voteResults.CLOSED ? ZG.voteResults.FIRST_VIEW : 0, picks: ["", "", "", ""], focus: 0, cols: 5, sid: "", email: "",
       typing: false, busy: false, sent: false, dirty: true, sparks: [], bursts: [], heldX: 0, heldY: 0, fx: 0.0,
       fy: 0.0, vw: 1280.0, vh: 720.0, picksMade: 0 };
   }
