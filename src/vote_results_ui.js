@@ -7,6 +7,7 @@ window.ZG = window.ZG || {};
   /* ---- ADAPTER : dom ---- */
   const LAND_GAP_MS = 260;         // between two winner cards
   const COUNT_MS = 900;            // the vote number counts up after its card lands
+  const TOP_N = 5;                 // places 1-5 numbered (Koh 16:41 "เอาแค่ 1-5 พอ"), the rest faint, no number (16:42)
   const COVERS_WAIT_MS = 1500;     // the winners land once, with their covers: wait for covers/index.js this long
   const live = { data: null, at: "", shown: -99, late: false };
 
@@ -94,7 +95,7 @@ window.ZG = window.ZG || {};
   }
   function row(r, max, host) {
     const U = ZG.voteUi;
-    const d = U.el("div", "vt-rrow" + (r.top ? " top" : ""), host);
+    const d = U.el("div", "vt-rrow" + (r.top ? " top" : "") + (r.rank === 0 ? " faint" : ""), host);
     U.el("b", "vt-rank", d).textContent = r.rank > 0 ? String(r.rank) : "";
     ZG.voteCards.cover(ZG.voteCards.byId(r.id), d);
     const t = U.el("div", "vt-rmid", d);
@@ -131,7 +132,10 @@ window.ZG = window.ZG || {};
     host.className = "vt-list vt-rlist";
     const a = ZG.voteData.AWARDS[s.award];
     heads(a.name, a.en);
-    const rs = ZG.voteResults.rows(d.counts[a.id], a.kind);
+    const rs = ZG.voteResults.rows(d.counts[a.id], a.kind).map(function (r, i) {
+      r.rank = i < TOP_N ? r.rank : 0;
+      return r;
+    });
     const max = rs.length ? rs[0].votes : 0;
     rs.forEach(function (r) {
       row(r, max, host);

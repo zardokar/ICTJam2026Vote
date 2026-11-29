@@ -25,8 +25,9 @@ window.__spec = async function (world) {
   V.goAward(s, 1);
   out.push(["results: a pip opens that award", s.screen === V.SCR_RESULTS && s.award === 1]);
   const rr = R.rows({ G1: 34, G3: 7, G12: 7, G2: 0 }, "G");
-  out.push(["results: most votes first, a tie shares a rank, 0 votes has no rank", rr[0].id === "G1" && rr[0].top &&
-    rr[1].rank === 2 && rr[2].rank === 2 && rr[1].votes === 7 && rr[3].rank === 0 && rr.length === 19]);
+  out.push(["results: most votes first, ranks 1, 2, 3 never repeat, 0 votes has no rank", rr[0].id === "G1" &&
+    rr[0].top && rr[1].rank === 2 && rr[2].rank === 3 && rr[1].votes === 7 && !rr[1].top && rr[3].rank === 0 &&
+    rr.length === 19]);
   out.push(["results: the animation award lists the 5 animations", R.rows({}, "A").length === 5]);
   s.screen = V.SCR_SIGN;
   s.award = 0;

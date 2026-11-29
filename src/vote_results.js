@@ -19,7 +19,8 @@ window.ZG = window.ZG || {};
   const SNAPSHOT = { ballots: 75, at: "16:32", counts: {"a1": {"G1": 46, "G2": 2, "G3": 12, "G4": 2, "G5": 0, "G6": 0, "G7": 1, "G8": 1, "G9": 1, "G10": 1, "G11": 0, "G12": 4, "G13": 3, "G14": 1, "G15": 0, "G16": 1, "G17": 0, "G18": 0, "G19": 0}, "a2": {"G1": 0, "G2": 3, "G3": 6, "G4": 7, "G5": 5, "G6": 0, "G7": 35, "G8": 0, "G9": 5, "G10": 1, "G11": 0, "G12": 6, "G13": 1, "G14": 1, "G15": 3, "G16": 0, "G17": 2, "G18": 0, "G19": 0}, "a3": {"G1": 5, "G2": 4, "G3": 10, "G4": 3, "G5": 0, "G6": 0, "G7": 7, "G8": 1, "G9": 12, "G10": 0, "G11": 0, "G12": 8, "G13": 15, "G14": 1, "G15": 3, "G16": 1, "G17": 5, "G18": 0, "G19": 0}, "a4": {"A1": 2, "A2": 28, "A3": 33, "A4": 7, "A5": 5}} };
 
   /* ---- LOGICAL ---- */
-  // every entry of one award kind, most votes first (title breaks a tie); equal votes share a rank; 0 votes = no rank
+  // every entry of one award kind, most votes first (title breaks a tie); ranks run 1, 2, 3 … with no repeat
+  // (Koh 16:41: a repeated 5 reads as a mistake); 0 votes = no rank; top = the most votes (a tie there keeps both)
   function rows(counts, kind) {
     const out = ZG.voteData.ENTRIES.filter(function (e) {
       return e.kind === kind;
@@ -32,8 +33,8 @@ window.ZG = window.ZG || {};
       return b.votes - a.votes || (a.title < b.title ? -1 : a.title > b.title ? 1 : 0);
     });
     out.forEach(function (r, i) {
-      r.rank = r.votes > 0 ? (i > 0 && out[i - 1].votes === r.votes ? out[i - 1].rank : i + 1) : 0;
-      r.top = r.rank === 1;
+      r.rank = r.votes > 0 ? i + 1 : 0;
+      r.top = r.votes > 0 && r.votes === out[0].votes;
     });
     return out;
   }
