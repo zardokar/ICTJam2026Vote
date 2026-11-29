@@ -1,5 +1,5 @@
 /* GAME ICTJam_Vote — the results (voting closed, Koh 16:27): first the four winners landing one by one with a count-up
-   and a sparkle burst (Koh 16:34 "สรุปรางวัลแบบมี animation"), then each award ranked in full, then every entry of
+   and a sparkle burst (Koh 16:34 "สรุปรางวัลแบบมี animation"; the numbers are hidden by CSS, Koh 16:45 "แค่ซ่อน"), then each award ranked in full, then every entry of
    the jam with its team and link ("แนะนำของทุกคนด้วย"). Numbers come from the frozen snapshot in vote_results.js. */
 window.ZG = window.ZG || {};
 (function (ZG) {
